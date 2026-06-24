@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BellZ Studio Organizer | Stop Muddy Mixes</title>
+    <style>
+        /* Base Reset & Typography */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0f1115; /* Dark studio aesthetic */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 600px;
+            background-color: #1a1d24;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2a2e39;
+        }
+
+        /* Mockup Image Placeholder */
+        .mockup-container {
+            width: 100%;
+            height: 200px;
+            background-color: #2a2e39;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            border: 2px dashed #3f4455;
+            color: #8b92a5;
+            font-size: 0.9rem;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            color: #f1f3f8;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #a0a6b5;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        /* Bullet Points */
+        .features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .features li {
+            margin-bottom: 15px;
+            line-height: 1.5;
+            color: #cfd4e0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        /* Custom Checkmark for Bullets */
+        .features li::before {
+            content: "🔥";
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+
+        .features strong {
+            color: #ffffff;
+        }
+
+        /* Form Styling */
+        .optin-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #3f4455;
+            background-color: #0f1115;
+            color: #ffffff;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus {
+            border-color: #ff5e3a; /* Accent color */
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            background-color: #ff5e3a; /* FL Studio orange vibe */
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #e04a29;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        /* Footer / Disclaimer */
+        .disclaimer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #6b7280;
+            margin-top: 15px;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="mockup-container">
+            [Insert Image of ClickUp Workspace Here]
+        </div>
+
+        <h1>Stop Losing Your Best Tracks to Muddy Mixes & Chaotic Workflows.</h1>
+        <p class="subtitle">Get the automated Studio Organizer that keeps your vocal chains, drum processing tips, and plugin secrets all in one place.</p>
+
+        <ul class="features">
+            <li><strong>The Budget Vocal Chain:</strong> The exact hardware and EQ frequencies to kill room reflection in an untreated bedroom.</li>
+            <li><strong>Drum Processing Blueprints:</strong> Stop stacking compressors. Learn the clipping secrets to make boom-bap drums punch through dark melodies.</li>
+            <li><strong>The Tip Compiler:</strong> A built-in system to instantly organize every new YouTube tutorial tip you learn into categorized folders.</li>
+        </ul>
+
+        <form class="optin-form" action="#" method="POST">
+            <input type="text" name="fields[first_name]" placeholder="First Name" required>
+            <input type="email" name="email_address" placeholder="Email Address" required>
+            <button type="submit">SEND ME THE FREE ORGANIZER TEMPLATE</button>
+        </form>
+
+        <p class="disclaimer">We will never spam you. Unsubscribe at any time.</p>
+    </div>
+
+</body>
+</html>
